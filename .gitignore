@@ -1,0 +1,39 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs / outputs
+logs/
+outputs/
+lightning_logs/
+
+# Model weights (too large for GitHub)
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
